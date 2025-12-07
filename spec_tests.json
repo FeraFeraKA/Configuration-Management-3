@@ -1,0 +1,19 @@
+{
+  "program": [
+    {
+      "op": "LOAD_CONST",
+      "value": 764
+    },
+    {
+      "op": "LOAD_MEM",
+      "address": 11
+    },
+    {
+      "op": "STORE_MEM"
+    },
+    {
+      "op": "LT_MEM",
+      "result_address": 355
+    }
+  ]
+}
